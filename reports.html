@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Reports - CloudCampus</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <section class="form-section">
+        <div class="form-card">
+
+            <h1>Campus Item Reports</h1>
+            <p>View all lost and found items.</p>
+
+            {% if reports %}
+
+                {% for item in reports %}
+
+                    <div class="report-item">
+
+                        <h3>{{ item['item_name'] }}</h3>
+
+                        <p><strong>Type:</strong> {{ item['item_type'] }}</p>
+                        <p><strong>Category:</strong> {{ item['category'] }}</p>
+                        <p><strong>Colour:</strong> {{ item['colour'] or 'Not specified' }}</p>
+                        <p><strong>Location:</strong> {{ item['location'] }}</p>
+                        <p><strong>Date:</strong> {{ item['item_date'] }}</p>
+                        <p><strong>Description:</strong> {{ item['description'] or 'No description' }}</p>
+
+                    </div>
+
+                    <hr>
+
+                {% endfor %}
+
+            {% else %}
+
+                <p>No reports available yet.</p>
+
+            {% endif %}
+
+            <a href="/">Back to Home</a>
+
+        </div>
+    </section>
+
+</body>
+</html>

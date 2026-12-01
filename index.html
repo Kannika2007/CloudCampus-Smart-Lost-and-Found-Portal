@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudCampus - Lost & Found</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Welcome to CloudCampus</h1>
+
+        <h2>Smart Campus Lost & Found Portal</h2>
+
+        <p>
+            Lost something? Found something?
+            Connect with your campus community.
+        </p>
+        <div class="hero-buttons">
+    <a href="/lost" class="btn btn-lost">Report Lost Item</a>
+    <a href="/found" class="btn btn-found">Report Found Item</a>
+    <a href="/reports" class="btn btn-found">
+    View All Reports
+</a>
+</div>
+    </section>
+
+</body>
+</html>

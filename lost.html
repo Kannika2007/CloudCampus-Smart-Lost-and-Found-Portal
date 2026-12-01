@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Lost Item - CloudCampus</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <section class="form-section">
+        <div class="form-card">
+
+            <h1>Report a Lost Item</h1>
+            <p>Provide details about the item you lost.</p>
+
+            <form method="POST" action="/lost">
+
+                <label>Item Name</label>
+                <input type="text" name="item_name"
+                       placeholder="e.g. Blue Water Bottle" required>
+
+                <label>Category</label>
+                <select name="category" required>
+                    <option value="">Select Category</option>
+                    <option>Electronics</option>
+                    <option>Books & Notes</option>
+                    <option>Clothing</option>
+                    <option>Accessories</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Item Colour</label>
+                <input type="text" name="colour"
+                       placeholder="e.g. Blue">
+
+                <label>Last Seen Location</label>
+                <input type="text" name="location"
+                       placeholder="e.g. College Library" required>
+
+                <label>Lost Date</label>
+                <input type="date" name="item_date" required>
+
+                <label>Additional Description</label>
+                <textarea name="description" rows="4"
+                          placeholder="Describe your item..."></textarea>
+
+                <button type="submit" class="submit-btn">
+                    Submit Report
+                </button>
+
+            </form>
+
+            <a href="/">Back to Home</a>
+
+        </div>
+    </section>
+
+</body>
+</html>
