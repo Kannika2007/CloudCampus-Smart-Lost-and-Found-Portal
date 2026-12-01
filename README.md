@@ -53,4 +53,4 @@ http://54.252.253.42
 ## Author
 Kannika M
 ## Week 2 Git Practice
-Practicing Git branches, commits, and pull requests.
+Learning Git branches, commits, pull requests, and collaboration.
