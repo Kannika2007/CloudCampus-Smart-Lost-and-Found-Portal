@@ -1,0 +1,17 @@
+services:
+  cloudcampus:
+    build: .
+    container_name: cloudcampus-compose
+    ports:
+      - "5000:5000"
+    volumes:
+      - cloudcampus_data:/app/data
+    networks:
+      - cloudcampus-net
+
+volumes:
+  cloudcampus_data:
+
+networks:
+  cloudcampus-net:
+    driver: bridge
